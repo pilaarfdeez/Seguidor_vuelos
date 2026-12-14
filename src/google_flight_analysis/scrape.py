@@ -50,6 +50,10 @@ def ScrapeObjects(objs, env, headless=False, add_cookies=False, deep_copy=False)
 	if type(objs) is _Scrape:
 		objs = [objs]
 
+	options = Options()
+	options.add_argument('--log-level=3')
+	options.add_argument("--disable-gpu")
+
 	user_agent = get_user_agent()
 	options.add_argument(f"user-agent={user_agent}")
 	logger.debug(f'User agent chosen: {user_agent}')
@@ -496,11 +500,9 @@ class _Scrape:
 			results = None
 			try:
 				results = self._make_url_request(url, driver)
-			except TimeoutException:
-				logger.warning(
-					'''TimeoutException, try again and check your internet connection!\n
-					Also possible that no flights exist for your query :('''.replace('\t','')
-				)
+			except (TimeoutException, NoSuchElementException):
+				logger.warning(f"Unexpected page for {url} (title: {driver.title!r}, url: {driver.current_url})")
+				driver.save_screenshot(f"data/images/fail_{date}.png")
 				return -1
 
 			if self._explore:
