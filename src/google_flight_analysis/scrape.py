@@ -51,6 +51,12 @@ def ScrapeObjects(objs, env, headless=False, add_cookies=False, deep_copy=False)
 	if type(objs) is _Scrape:
 		objs = [objs]
 
+	# First try to get the results without a browser (see _scrape_data_api). Only the
+	# queries that are not supported there, or that fail, are scraped with Selenium.
+	objs = [obj for obj in objs if not obj._scrape_data_api()]
+	if not objs:
+		return
+
 	options = Options()
 	options.add_argument('--log-level=3')
 	options.add_argument("--disable-gpu")
@@ -87,6 +93,17 @@ def ScrapeObjects(objs, env, headless=False, add_cookies=False, deep_copy=False)
 
 	if deep_copy:
 		return objs # returns objs as copy
+
+
+def _format_minutes(minutes):
+	'''Format minutes like Google Flights does ("2 hr 50 min"), as expected by save_results/Bargain.'''
+	hours, mins = divmod(int(minutes), 60)
+	parts = []
+	if hours:
+		parts.append(f'{hours} hr')
+	if mins or not hours:
+		parts.append(f'{mins} min')
+	return ' '.join(parts)
 
 
 def _mask_automation(driver):
@@ -502,6 +519,85 @@ class _Scrape:
 			
 
 
+	def _scrape_data_api(self) -> bool:
+		'''
+		Get the results of a one-way query without a browser, using the `fli` library (PyPI: `flights`).
+		It requests Google Flights with a real-Chrome network fingerprint and decodes the flight data
+		embedded in the page, so it does not depend on the page being rendered: headless Selenium
+		is increasingly served the empty landing page by Google's bot detection.
+
+		Returns True if the query was handled (self._data is set, possibly empty), or False if the
+		query is not supported here or the request failed, so the caller falls back to Selenium.
+		'''
+		if self._explore or self._type != 'one-way' or len(self._date) != 1:
+			return False
+		try:
+			from fli.models import (Airport, FlightSearchFilters, FlightSegment, MaxStops,
+									PassengerInfo, SeatType, SortBy)
+			from fli.search import SearchFlights
+		except ImportError:
+			logger.warning('Library "flights" (fli) not installed --> using Selenium')
+			return False
+		if any(code not in Airport.__members__ for code in self._origin + self._dest):
+			return False  # cities/countries or codes unknown to fli
+
+		date = self._date[0]
+		if dt.date.fromisoformat(date) < dt.date.today():
+			logger.warning(f"Search date {date} is in the past")
+			self._data = pd.DataFrame()
+			return True
+
+		try:
+			filters = FlightSearchFilters(
+				passenger_info=PassengerInfo(adults=1),
+				flight_segments=[FlightSegment(
+					departure_airport=[[Airport[code], 0] for code in self._origin],
+					arrival_airport=[[Airport[code], 0] for code in self._dest],
+					travel_date=date,
+				)],
+				seat_type=SeatType.ECONOMY,
+				stops=MaxStops.TWO_OR_FEWER_STOPS,
+				sort_by=SortBy.CHEAPEST,
+			)
+			results = SearchFlights().search(filters, currency='EUR', language='en') or []
+		except Exception as e:
+			logger.warning(f'API search failed for {date}: {self._origin} --> {self._dest} ({e!r}) --> using Selenium')
+			return False
+
+		search_date = dt.date.today().isoformat()
+		rows = []
+		for res in results:
+			if res.price is None:
+				continue
+			first, last = res.legs[0], res.legs[-1]
+			airlines = res.primary_airline_name or ', '.join(dict.fromkeys(leg.airline.value for leg in res.legs))
+			if not res.layovers:
+				layover = None
+			elif len(res.layovers) == 1:
+				layover = f'{_format_minutes(res.layovers[0].duration)} {res.layovers[0].airport.name}'
+			else:
+				layover = ', '.join(lay.airport.name for lay in res.layovers)
+			rows.append({
+				'Departure datetime': first.departure_datetime,
+				'Arrival datetime': last.arrival_datetime,
+				'Origin': first.departure_airport.name,
+				'Destination': last.arrival_airport.name,
+				'Airline(s)': airlines,
+				'Travel_Time': _format_minutes(res.duration),
+				'Price': int(round(res.price)),
+				'Num_Stops': res.stops,
+				'Layover': layover,
+				'CO2 Emission (kg)': res.co2_emissions_g // 1000 if res.co2_emissions_g else None,
+				'Emission Diff (%)': res.co2_emissions_delta_pct,
+				'Search Date': search_date,
+			})
+
+		self._data = pd.DataFrame(rows)
+		logger.debug(f'API: {len(rows)} flights for {date}: {self._origin} --> {self._dest}')
+		if rows:
+			save_results(self._data)
+		return True
+
 	def _make_url(self, tfs: bool = False, max_stops: int = 2):
 		'''Make the URL for the query. If tfs is True, use TFSData to create a b64 encoded URL.'''
 
@@ -738,7 +834,8 @@ class _Scrape:
 	def _is_landing_page(lines):
 		has_results = any(x in ("Sorted by top flights", "Checking prices from multiple sources...") for x in lines)
 		looks_like_home = any(x.startswith("Find cheap flights") for x in lines) and "Frequently asked questions" in lines
-		return looks_like_home and not has_results
+		only_header = len(lines) < 15  # e.g. ['Explore', 'Flights', 'Hotels', 'Vacation rentals', 'Sign in']
+		return (looks_like_home or only_header) and not has_results
 
 
 	@staticmethod
