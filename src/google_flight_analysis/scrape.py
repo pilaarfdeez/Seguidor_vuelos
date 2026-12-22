@@ -29,6 +29,7 @@ chromedriver_autoinstaller.install() # Check if chromedriver is installed correc
 logger = init_logger(__name__)
 
 date_format = "%Y-%m-%d"
+LANDING_PAGE_RETRIES = 2
 
 # Loading some browser options to bypass anti-bot systems
 
@@ -53,18 +54,15 @@ def ScrapeObjects(objs, env, headless=False, add_cookies=False, deep_copy=False)
 	options = Options()
 	options.add_argument('--log-level=3')
 	options.add_argument("--disable-gpu")
-
-	user_agent = get_user_agent()
-	options.add_argument(f"user-agent={user_agent}")
-	logger.debug(f'User agent chosen: {user_agent}')
+	options.add_argument("--lang=en-US")
+	options.add_argument("--disable-blink-features=AutomationControlled")
 	if headless or env == 'production':	# Necessary for Github Actions
-		options.add_argument("--headless")
+		options.add_argument("--headless=new")
 		options.add_argument("--no-sandbox")
 		options.add_argument("--disable-dev-shm-usage")
-		options.add_argument("--disable-blink-features=AutomationControlled") 
 
 	driver = webdriver.Chrome(options=options)
-	driver.execute_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+	_mask_automation(driver)
 
 	if add_cookies:  # Load and add cookies to Selenium driver
 		with open('data/cookies.json', 'r') as f:
@@ -89,6 +87,54 @@ def ScrapeObjects(objs, env, headless=False, add_cookies=False, deep_copy=False)
 
 	if deep_copy:
 		return objs # returns objs as copy
+
+
+def _mask_automation(driver):
+	'''
+	Make the (headless) browser present itself as a regular Chrome of its real version.
+
+	Google serves the empty Flights landing page instead of results to clients it flags as bots.
+	Sending a hard-coded old user agent (e.g. Chrome 100) from a Chrome 15x browser is a strong
+	signal, because the Sec-CH-UA client hints still report the real version. Headless Chrome
+	also announces itself as "HeadlessChrome". Here both are overridden consistently.
+	'''
+	try:
+		version = driver.capabilities.get('browserVersion', '')
+		major = version.split('.')[0]
+		user_agent = driver.execute_script("return navigator.userAgent").replace('HeadlessChrome', 'Chrome')
+		if 'Windows' in user_agent:
+			platform = 'Windows'
+		elif 'Mac OS' in user_agent:
+			platform = 'macOS'
+		else:
+			platform = 'Linux'
+		brands = [
+			{'brand': 'Google Chrome', 'version': major},
+			{'brand': 'Chromium', 'version': major},
+			{'brand': 'Not_A Brand', 'version': '24'},
+		]
+		driver.execute_cdp_cmd('Network.setUserAgentOverride', {
+			'userAgent': user_agent,
+			'acceptLanguage': 'en-US,en;q=0.9',
+			'userAgentMetadata': {
+				'brands': brands,
+				'fullVersionList': [{**b, 'version': version if b['version'] == major else b['version']} for b in brands],
+				'platform': platform,
+				'platformVersion': '',
+				'architecture': 'x86',
+				'model': '',
+				'mobile': False,
+			},
+		})
+		logger.debug(f'User agent: {user_agent}')
+	except Exception as e:
+		logger.warning(f'Could not override user agent: {e}')
+
+	# execute_script would only patch the current (blank) page; this runs on every page load
+	driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {
+		'source': "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
+	})
+
 
 class _Scrape:
 
@@ -533,8 +579,12 @@ class _Scrape:
 			try:
 				start = res2.index("Checking prices from multiple sources...") + 1
 			except ValueError:
-				logger.error(f'Error parsing flight results of query {self._date}: {self._origin} --> {self._dest}')
-				logger.info(f"Query result: {res2}")
+				if self._is_landing_page(res2):
+					logger.error(f'Google kept returning the landing page (bot detection) for query {self._date}: {self._origin} --> {self._dest}')
+					logger.debug(f"Query result: {res2}")
+				else:
+					logger.error(f'Error parsing flight results of query {self._date}: {self._origin} --> {self._dest}')
+					logger.info(f"Query result: {res2}")
 				return None
 		
 		if "Trains to considerTo arrive closer to your destination" in res2:
@@ -669,11 +719,27 @@ class _Scrape:
 		# WebDriverWait(driver, timeout = 10).until(lambda d: len(_Scrape._get_flight_elements(d)) > 100)
 		if self._explore:
 			results = self._get_source_page(driver)
-		else:	
+		else:
 			results = self._get_flight_elements(driver)
+			# Google sometimes answers with the generic landing page (soft bot block): retry a few times
+			for attempt in range(1, LANDING_PAGE_RETRIES + 1):
+				if not self._is_landing_page(results):
+					break
+				logger.warning(f'Google returned the Flights landing page instead of results '
+							   f'(attempt {attempt}/{LANDING_PAGE_RETRIES + 1}) --> retrying')
+				driver.delete_all_cookies()
+				random_wait(4 * attempt, 8 * attempt)
+				driver.get(url)
+				results = self._get_flight_elements(driver)
 
 		return results
-	
+
+	@staticmethod
+	def _is_landing_page(lines):
+		has_results = any(x in ("Sorted by top flights", "Checking prices from multiple sources...") for x in lines)
+		looks_like_home = any(x.startswith("Find cheap flights") for x in lines) and "Frequently asked questions" in lines
+		return looks_like_home and not has_results
+
 
 	@staticmethod
 	def _get_flight_elements(driver):
