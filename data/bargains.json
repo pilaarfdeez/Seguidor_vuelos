@@ -33,12 +33,12 @@
                 ],
                 "price": [
                     "64",
-                    "35"
+                    "36"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 0,
-                "total_price": "99"
+                "price_change": 2,
+                "total_price": "100"
             },
             {
                 "date": [
@@ -75,7 +75,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "104"
             },
             {
@@ -113,7 +113,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "111"
             },
             {
@@ -146,51 +146,13 @@
                     "0"
                 ],
                 "price": [
-                    "96",
-                    "35"
+                    "91",
+                    "36"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "131"
-            },
-            {
-                "date": [
-                    "2027-02-05",
-                    "2027-02-08"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "11:00",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "99",
-                    "35"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "134"
+                "total_price": "127"
             },
             {
                 "date": [
@@ -222,13 +184,13 @@
                     "0"
                 ],
                 "price": [
-                    "96",
+                    "91",
                     "40"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "136"
+                "total_price": "131"
             },
             {
                 "date": [
@@ -265,8 +227,46 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "137"
+            },
+            {
+                "date": [
+                    "2027-02-04",
+                    "2027-02-07"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "17:25",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "91",
+                    "47"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 1,
+                "total_price": "138"
             },
             {
                 "date": [
@@ -303,7 +303,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "139"
             },
             {
@@ -341,7 +341,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "139"
             },
             {
@@ -379,122 +379,8 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
-                "total_price": "139"
-            },
-            {
-                "date": [
-                    "2027-02-05",
-                    "2027-02-08"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "11:00",
-                    "09:45"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "99",
-                    "40"
-                ],
-                "job": "David",
-                "new": false,
                 "price_change": 0,
                 "total_price": "139"
-            },
-            {
-                "date": [
-                    "2027-02-04",
-                    "2027-02-07"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "17:25",
-                    "13:55"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "96",
-                    "47"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 0,
-                "total_price": "143"
-            },
-            {
-                "date": [
-                    "2027-02-05",
-                    "2027-02-07"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "11:00",
-                    "13:55"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "99",
-                    "47"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "146"
             },
             {
                 "date": [
@@ -526,13 +412,13 @@
                     "0"
                 ],
                 "price": [
-                    "115",
-                    "35"
+                    "112",
+                    "36"
                 ],
                 "job": "David",
-                "new": true,
-                "price_change": 0,
-                "total_price": "150"
+                "new": false,
+                "price_change": 1,
+                "total_price": "148"
             }
         ]
     },
@@ -569,13 +455,51 @@
                     "0"
                 ],
                 "price": [
-                    "41",
-                    "56"
+                    "38",
+                    "60"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "97"
+                "total_price": "98"
+            },
+            {
+                "date": [
+                    "2027-02-12",
+                    "2027-02-15"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "NUE"
+                ],
+                "time": [
+                    "11:00",
+                    "10:00"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "60"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 1,
+                "total_price": "106"
             },
             {
                 "date": [
@@ -608,45 +532,7 @@
                 ],
                 "price": [
                     "47",
-                    "56"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "103"
-            },
-            {
-                "date": [
-                    "2027-02-12",
-                    "2027-02-15"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "11:00",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "51",
-                    "56"
+                    "60"
                 ],
                 "job": "David",
                 "new": false,
@@ -683,13 +569,51 @@
                     "0"
                 ],
                 "price": [
-                    "41",
+                    "38",
                     "69"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
-                "total_price": "110"
+                "price_change": 1,
+                "total_price": "107"
+            },
+            {
+                "date": [
+                    "2027-02-12",
+                    "2027-02-15"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "11:00",
+                    "09:45"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "69"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 1,
+                "total_price": "115"
             },
             {
                 "date": [
@@ -726,46 +650,8 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "116"
-            },
-            {
-                "date": [
-                    "2027-02-12",
-                    "2027-02-15"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "11:00",
-                    "09:45"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "51",
-                    "69"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "120"
             },
             {
                 "date": [
@@ -798,12 +684,12 @@
                 ],
                 "price": [
                     "64",
-                    "56"
+                    "60"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "120"
+                "total_price": "124"
             },
             {
                 "date": [
@@ -840,7 +726,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "133"
             },
             {
@@ -873,13 +759,13 @@
                     "0"
                 ],
                 "price": [
-                    "41",
+                    "38",
                     "100"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
-                "total_price": "141"
+                "price_change": 1,
+                "total_price": "138"
             },
             {
                 "date": [
@@ -911,13 +797,13 @@
                     "0"
                 ],
                 "price": [
-                    "41",
+                    "38",
                     "102"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "143"
+                "total_price": "140"
             },
             {
                 "date": [
@@ -949,13 +835,51 @@
                     "0"
                 ],
                 "price": [
-                    "41",
+                    "38",
                     "102"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "143"
+                "total_price": "140"
+            },
+            {
+                "date": [
+                    "2027-02-12",
+                    "2027-02-15"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "11:00",
+                    "20:00"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 40 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Iberia"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "100"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "146"
             },
             {
                 "date": [
@@ -992,8 +916,84 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "147"
+            },
+            {
+                "date": [
+                    "2027-02-12",
+                    "2027-02-14"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "11:00",
+                    "07:25"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 30 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Lufthansa City Airlines"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "102"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "148"
+            },
+            {
+                "date": [
+                    "2027-02-12",
+                    "2027-02-15"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "11:00",
+                    "07:25"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 30 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Lufthansa City Airlines"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "102"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "148"
             },
             {
                 "date": [
@@ -1030,7 +1030,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "149"
             },
             {
@@ -1068,7 +1068,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "149"
             },
             {
@@ -1102,12 +1102,12 @@
                 ],
                 "price": [
                     "84",
-                    "56"
+                    "49"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 1,
-                "total_price": "140"
+                "total_price": "133"
             },
             {
                 "date": [
@@ -1140,12 +1140,12 @@
                 ],
                 "price": [
                     "86",
-                    "56"
+                    "49"
                 ],
                 "job": "Pilar",
-                "new": true,
-                "price_change": 0,
-                "total_price": "142"
+                "new": false,
+                "price_change": 1,
+                "total_price": "135"
             },
             {
                 "date": [
@@ -1177,13 +1177,13 @@
                     "0"
                 ],
                 "price": [
-                    "94",
-                    "56"
+                    "92",
+                    "49"
                 ],
                 "job": "Pilar",
-                "new": true,
-                "price_change": 0,
-                "total_price": "150"
+                "new": false,
+                "price_change": 1,
+                "total_price": "141"
             }
         ]
     },
@@ -1221,12 +1221,50 @@
                 ],
                 "price": [
                     "46",
-                    "46"
+                    "55"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "92"
+                "total_price": "101"
+            },
+            {
+                "date": [
+                    "2027-02-18",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "NUE"
+                ],
+                "time": [
+                    "17:20",
+                    "10:00"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "66"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "112"
             },
             {
                 "date": [
@@ -1258,13 +1296,13 @@
                     "0"
                 ],
                 "price": [
-                    "56",
-                    "46"
+                    "63",
+                    "55"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "102"
+                "total_price": "118"
             },
             {
                 "date": [
@@ -1297,12 +1335,12 @@
                 ],
                 "price": [
                     "46",
-                    "60"
+                    "72"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "106"
+                "total_price": "118"
             },
             {
                 "date": [
@@ -1335,126 +1373,12 @@
                 ],
                 "price": [
                     "63",
-                    "46"
+                    "55"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "109"
-            },
-            {
-                "date": [
-                    "2027-02-18",
-                    "2027-02-22"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "17:20",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "46",
-                    "65"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 1,
-                "total_price": "111"
-            },
-            {
-                "date": [
-                    "2027-02-17",
-                    "2027-02-21"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "13:10",
-                    "13:55"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "56",
-                    "60"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "116"
-            },
-            {
-                "date": [
-                    "2027-02-17",
-                    "2027-02-22"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "13:10",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "56",
-                    "65"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 1,
-                "total_price": "121"
+                "total_price": "118"
             },
             {
                 "date": [
@@ -1491,122 +1415,160 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "121"
             },
             {
                 "date": [
-                    "2027-02-19",
-                    "2027-02-21"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "11:00",
-                    "13:55"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "63",
-                    "60"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "123"
-            },
-            {
-                "date": [
-                    "2027-02-19",
+                    "2027-02-18",
                     "2027-02-22"
                 ],
                 "origin": [
                     "FMM",
-                    "AGP"
+                    "MAD"
                 ],
                 "destination": [
                     "AGP",
-                    "NUE"
+                    "MUC"
                 ],
                 "time": [
-                    "11:00",
-                    "10:00"
+                    "17:20",
+                    "10:50"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "2 hr 55 min"
+                    "5 hr 55 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "Ryanair"
+                    "KLM"
                 ],
                 "stops": [
                     "0",
-                    "0"
+                    "1"
                 ],
                 "price": [
-                    "63",
-                    "65"
+                    "46",
+                    "82"
                 ],
                 "job": "David",
-                "new": false,
-                "price_change": 2,
+                "new": true,
+                "price_change": 0,
                 "total_price": "128"
             },
             {
                 "date": [
                     "2027-02-17",
-                    "2027-02-21"
+                    "2027-02-22"
                 ],
                 "origin": [
                     "FMM",
-                    "MAD"
+                    "AGP"
                 ],
                 "destination": [
                     "AGP",
-                    "MUC"
+                    "NUE"
                 ],
                 "time": [
                     "13:10",
-                    "07:05"
+                    "10:00"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "2 hr 40 min"
+                    "2 hr 55 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "Air Europa"
+                    "Ryanair"
                 ],
                 "stops": [
                     "0",
                     "0"
                 ],
                 "price": [
-                    "56",
-                    "75"
+                    "63",
+                    "66"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
-                "total_price": "131"
+                "price_change": 2,
+                "total_price": "129"
+            },
+            {
+                "date": [
+                    "2027-02-19",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "NUE"
+                ],
+                "time": [
+                    "11:00",
+                    "10:00"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "63",
+                    "66"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "129"
+            },
+            {
+                "date": [
+                    "2027-02-17",
+                    "2027-02-21"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "13:10",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "63",
+                    "72"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "135"
             },
             {
                 "date": [
@@ -1643,12 +1605,50 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "135"
             },
             {
                 "date": [
                     "2027-02-19",
+                    "2027-02-21"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "11:00",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "63",
+                    "72"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "135"
+            },
+            {
+                "date": [
+                    "2027-02-17",
                     "2027-02-21"
                 ],
                 "origin": [
@@ -1660,7 +1660,7 @@
                     "MUC"
                 ],
                 "time": [
-                    "11:00",
+                    "13:10",
                     "07:05"
                 ],
                 "travel_time": [
@@ -1686,8 +1686,8 @@
             },
             {
                 "date": [
-                    "2027-02-17",
-                    "2027-02-22"
+                    "2027-02-19",
+                    "2027-02-21"
                 ],
                 "origin": [
                     "FMM",
@@ -1698,7 +1698,7 @@
                     "MUC"
                 ],
                 "time": [
-                    "13:10",
+                    "11:00",
                     "07:05"
                 ],
                 "travel_time": [
@@ -1714,12 +1714,126 @@
                     "0"
                 ],
                 "price": [
-                    "56",
-                    "89"
+                    "63",
+                    "75"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
+                "total_price": "138"
+            },
+            {
+                "date": [
+                    "2027-02-18",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "NUE"
+                ],
+                "time": [
+                    "17:20",
+                    "13:05"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "4 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "KLM"
+                ],
+                "stops": [
+                    "0",
+                    "1"
+                ],
+                "price": [
+                    "46",
+                    "98"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "144"
+            },
+            {
+                "date": [
+                    "2027-02-17",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "13:10",
+                    "10:50"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "5 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "KLM"
+                ],
+                "stops": [
+                    "0",
+                    "1"
+                ],
+                "price": [
+                    "63",
+                    "82"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "145"
+            },
+            {
+                "date": [
+                    "2027-02-19",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "11:00",
+                    "10:50"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "5 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "KLM"
+                ],
+                "stops": [
+                    "0",
+                    "1"
+                ],
+                "price": [
+                    "63",
+                    "82"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
                 "total_price": "145"
             },
             {
@@ -1757,7 +1871,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "146"
             },
             {
@@ -1795,7 +1909,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "148"
             },
             {
@@ -1833,46 +1947,8 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
-                "total_price": "148"
-            },
-            {
-                "date": [
-                    "2027-02-18",
-                    "2027-02-22"
-                ],
-                "origin": [
-                    "FMM",
-                    "MAD"
-                ],
-                "destination": [
-                    "AGP",
-                    "MUC"
-                ],
-                "time": [
-                    "17:20",
-                    "15:05"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 40 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Air Europa"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "46",
-                    "104"
-                ],
-                "job": "David",
-                "new": true,
                 "price_change": 0,
-                "total_price": "150"
+                "total_price": "148"
             },
             {
                 "date": [
@@ -1908,7 +1984,45 @@
                     "104"
                 ],
                 "job": "David",
-                "new": true,
+                "new": false,
+                "price_change": 0,
+                "total_price": "150"
+            },
+            {
+                "date": [
+                    "2027-02-18",
+                    "2027-02-22"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "17:20",
+                    "15:05"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 40 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Air Europa"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "46",
+                    "104"
+                ],
+                "job": "David",
+                "new": false,
                 "price_change": 0,
                 "total_price": "150"
             },
@@ -1943,12 +2057,12 @@
                 ],
                 "price": [
                     "38",
-                    "42"
+                    "46"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 1,
-                "total_price": "80"
+                "price_change": 2,
+                "total_price": "84"
             },
             {
                 "date": [
@@ -1981,12 +2095,12 @@
                 ],
                 "price": [
                     "57",
-                    "42"
+                    "46"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 1,
-                "total_price": "99"
+                "price_change": 2,
+                "total_price": "103"
             },
             {
                 "date": [
@@ -2019,12 +2133,12 @@
                 ],
                 "price": [
                     "66",
-                    "42"
+                    "46"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 1,
-                "total_price": "108"
+                "price_change": 2,
+                "total_price": "112"
             }
         ]
     },
@@ -2062,88 +2176,12 @@
                 ],
                 "price": [
                     "48",
-                    "42"
+                    "48"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "90"
-            },
-            {
-                "date": [
-                    "2027-02-26",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "11:00",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "65",
-                    "42"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 1,
-                "total_price": "107"
-            },
-            {
-                "date": [
-                    "2027-02-24",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "13:10",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "73",
-                    "42"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "115"
+                "total_price": "96"
             },
             {
                 "date": [
@@ -2180,11 +2218,49 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "116"
             },
             {
                 "date": [
+                    "2027-02-24",
+                    "2027-03-01"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "NUE"
+                ],
+                "time": [
+                    "13:10",
+                    "10:00"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 55 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "75",
+                    "48"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "123"
+            },
+            {
+                "date": [
                     "2027-02-25",
                     "2027-03-01"
                 ],
@@ -2218,125 +2294,11 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
+                "price_change": 0,
                 "total_price": "123"
             },
             {
                 "date": [
-                    "2027-02-26",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "11:00",
-                    "09:45"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "65",
-                    "68"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "133"
-            },
-            {
-                "date": [
-                    "2027-02-26",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "NUE",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "06:00",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "3 hr 5 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "97",
-                    "42"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "139"
-            },
-            {
-                "date": [
-                    "2027-02-26",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "FMM",
-                    "MAD"
-                ],
-                "destination": [
-                    "AGP",
-                    "MUC"
-                ],
-                "time": [
-                    "11:00",
-                    "07:05"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 40 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Air Europa"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "65",
-                    "75"
-                ],
-                "job": "David",
-                "new": true,
-                "price_change": 0,
-                "total_price": "140"
-            },
-            {
-                "date": [
                     "2027-02-24",
                     "2027-03-01"
                 ],
@@ -2365,98 +2327,22 @@
                     "0"
                 ],
                 "price": [
-                    "73",
+                    "75",
                     "68"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "141"
-            },
-            {
-                "date": [
-                    "2027-02-26",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "NUE",
-                    "AGP"
-                ],
-                "destination": [
-                    "MAD",
-                    "NUE"
-                ],
-                "time": [
-                    "18:25",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "5 hr 10 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "KLM",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "1",
-                    "0"
-                ],
-                "price": [
-                    "105",
-                    "42"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "147"
-            },
-            {
-                "date": [
-                    "2027-02-24",
-                    "2027-03-01"
-                ],
-                "origin": [
-                    "FMM",
-                    "MAD"
-                ],
-                "destination": [
-                    "AGP",
-                    "MUC"
-                ],
-                "time": [
-                    "13:10",
-                    "07:05"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 40 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Air Europa"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "73",
-                    "75"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 1,
-                "total_price": "148"
+                "total_price": "143"
             },
             {
                 "date": [
                     "2027-02-25",
-                    "2027-03-01"
+                    "2027-02-28"
                 ],
                 "origin": [
                     "FMM",
-                    "AGP"
+                    "MAD"
                 ],
                 "destination": [
                     "AGP",
@@ -2464,7 +2350,7 @@
                 ],
                 "time": [
                     "17:20",
-                    "15:25"
+                    "06:05"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
@@ -2472,7 +2358,7 @@
                 ],
                 "airline": [
                     "Ryanair",
-                    "Vueling"
+                    "KLM"
                 ],
                 "stops": [
                     "0",
@@ -2480,12 +2366,50 @@
                 ],
                 "price": [
                     "48",
-                    "100"
+                    "98"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "146"
+            },
+            {
+                "date": [
+                    "2027-02-24",
+                    "2027-03-01"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "13:10",
+                    "07:05"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 40 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Air Europa"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "75",
+                    "75"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 2,
-                "total_price": "148"
+                "total_price": "150"
             },
             {
                 "date": [
@@ -2522,7 +2446,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "150"
             },
             {
@@ -2560,7 +2484,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "150"
             },
             {
@@ -2598,7 +2522,7 @@
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "150"
             },
             {
@@ -2632,12 +2556,12 @@
                 ],
                 "price": [
                     "40",
-                    "77"
+                    "67"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 1,
-                "total_price": "117"
+                "total_price": "107"
             },
             {
                 "date": [
@@ -2669,19 +2593,57 @@
                     "0"
                 ],
                 "price": [
-                    "71",
-                    "77"
+                    "66",
+                    "67"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 2,
-                "total_price": "148"
+                "price_change": 1,
+                "total_price": "133"
             }
         ]
     },
     {
         "week": "2027-03-01 to 2027-03-07",
         "combinations": [
+            {
+                "date": [
+                    "2027-03-05",
+                    "2027-03-07"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "11:00",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "59",
+                    "63"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 1,
+                "total_price": "122"
+            },
             {
                 "date": [
                     "2027-03-03",
@@ -2713,50 +2675,50 @@
                 ],
                 "price": [
                     "68",
-                    "69"
+                    "63"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
-                "total_price": "137"
+                "price_change": 1,
+                "total_price": "131"
             },
             {
                 "date": [
                     "2027-03-05",
-                    "2027-03-07"
+                    "2027-03-08"
                 ],
                 "origin": [
                     "FMM",
-                    "AGP"
+                    "BIO"
                 ],
                 "destination": [
                     "AGP",
-                    "FMM"
+                    "MUC"
                 ],
                 "time": [
                     "11:00",
-                    "13:55"
+                    "17:20"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "2 hr 50 min"
+                    "4 hr 55 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "Ryanair"
+                    "KLM"
                 ],
                 "stops": [
                     "0",
-                    "0"
+                    "1"
                 ],
                 "price": [
-                    "70",
-                    "69"
+                    "59",
+                    "78"
                 ],
                 "job": "David",
-                "new": true,
-                "price_change": 0,
-                "total_price": "139"
+                "new": false,
+                "price_change": 1,
+                "total_price": "137"
             },
             {
                 "date": [
@@ -2798,12 +2760,50 @@
             },
             {
                 "date": [
-                    "2027-03-05",
-                    "2027-03-08"
+                    "2027-03-04",
+                    "2027-03-07"
                 ],
                 "origin": [
                     "FMM",
-                    "BIO"
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "17:25",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "85",
+                    "63"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "148"
+            },
+            {
+                "date": [
+                    "2027-03-05",
+                    "2027-03-07"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
                 ],
                 "destination": [
                     "AGP",
@@ -2811,23 +2811,61 @@
                 ],
                 "time": [
                     "11:00",
-                    "17:20"
+                    "15:05"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "4 hr 55 min"
+                    "2 hr 40 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "KLM"
+                    "Air Europa"
                 ],
                 "stops": [
                     "0",
-                    "1"
+                    "0"
                 ],
                 "price": [
-                    "70",
-                    "78"
+                    "59",
+                    "89"
+                ],
+                "job": "David",
+                "new": true,
+                "price_change": 0,
+                "total_price": "148"
+            },
+            {
+                "date": [
+                    "2027-03-05",
+                    "2027-03-08"
+                ],
+                "origin": [
+                    "FMM",
+                    "MAD"
+                ],
+                "destination": [
+                    "AGP",
+                    "MUC"
+                ],
+                "time": [
+                    "11:00",
+                    "07:05"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 40 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Air Europa"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "59",
+                    "89"
                 ],
                 "job": "David",
                 "new": true,
@@ -2869,7 +2907,7 @@
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "143"
             }
         ]
@@ -2877,44 +2915,6 @@
     {
         "week": "2027-03-08 to 2027-03-14",
         "combinations": [
-            {
-                "date": [
-                    "2027-03-11",
-                    "2027-03-15"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "NUE"
-                ],
-                "time": [
-                    "17:25",
-                    "10:00"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 55 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "66",
-                    "65"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "131"
-            },
             {
                 "date": [
                     "2027-03-10",
@@ -2945,18 +2945,18 @@
                     "0"
                 ],
                 "price": [
-                    "71",
-                    "65"
+                    "66",
+                    "70"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 2,
+                "price_change": 0,
                 "total_price": "136"
             },
             {
                 "date": [
                     "2027-03-11",
-                    "2027-03-14"
+                    "2027-03-15"
                 ],
                 "origin": [
                     "FMM",
@@ -2964,15 +2964,15 @@
                 ],
                 "destination": [
                     "AGP",
-                    "FMM"
+                    "NUE"
                 ],
                 "time": [
                     "17:25",
-                    "13:55"
+                    "10:00"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "2 hr 50 min"
+                    "2 hr 55 min"
                 ],
                 "airline": [
                     "Ryanair",
@@ -2983,8 +2983,8 @@
                     "0"
                 ],
                 "price": [
-                    "66",
-                    "73"
+                    "69",
+                    "70"
                 ],
                 "job": "David",
                 "new": false,
@@ -3021,8 +3021,46 @@
                     "0"
                 ],
                 "price": [
-                    "71",
-                    "73"
+                    "66",
+                    "75"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 1,
+                "total_price": "141"
+            },
+            {
+                "date": [
+                    "2027-03-11",
+                    "2027-03-14"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "17:25",
+                    "13:55"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "69",
+                    "75"
                 ],
                 "job": "David",
                 "new": false,
@@ -3060,12 +3098,12 @@
                 ],
                 "price": [
                     "35",
-                    "55"
+                    "53"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 2,
-                "total_price": "90"
+                "price_change": 1,
+                "total_price": "88"
             },
             {
                 "date": [
@@ -3097,13 +3135,13 @@
                     "0"
                 ],
                 "price": [
-                    "47",
-                    "55"
+                    "45",
+                    "53"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 2,
-                "total_price": "102"
+                "price_change": 1,
+                "total_price": "98"
             },
             {
                 "date": [
@@ -3135,94 +3173,13 @@
                     "0"
                 ],
                 "price": [
-                    "56",
-                    "55"
+                    "49",
+                    "53"
                 ],
                 "job": "Pilar",
                 "new": false,
-                "price_change": 2,
-                "total_price": "111"
-            }
-        ]
-    },
-    {
-        "week": "2027-03-15 to 2027-03-21",
-        "combinations": [
-            {
-                "date": [
-                    "2027-03-17",
-                    "2027-03-22"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "13:10",
-                    "09:45"
-                ],
-                "travel_time": [
-                    "2 hr 55 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "101",
-                    "36"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 2,
-                "total_price": "137"
-            },
-            {
-                "date": [
-                    "2027-03-19",
-                    "2027-03-22"
-                ],
-                "origin": [
-                    "NUE",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
-                    "FMM"
-                ],
-                "time": [
-                    "06:00",
-                    "09:45"
-                ],
-                "travel_time": [
-                    "3 hr 5 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "114",
-                    "36"
-                ],
-                "job": "David",
-                "new": true,
-                "price_change": 0,
-                "total_price": "150"
+                "price_change": 1,
+                "total_price": "102"
             }
         ]
     },
@@ -3240,32 +3197,32 @@
                 ],
                 "destination": [
                     "AGP",
-                    "FMM"
+                    "MUC"
                 ],
                 "time": [
                     "20:55",
-                    "05:50"
+                    "07:10"
                 ],
                 "travel_time": [
                     "3 hr 4 min",
-                    "2 hr 45 min"
+                    "2 hr 50 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "Ryanair"
+                    "Norwegian"
                 ],
                 "stops": [
                     "0",
                     "0"
                 ],
                 "price": [
-                    "62",
-                    "44"
+                    "56",
+                    "46"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "106"
+                "total_price": "102"
             },
             {
                 "date": [
@@ -3278,52 +3235,14 @@
                 ],
                 "destination": [
                     "AGP",
-                    "MUC"
-                ],
-                "time": [
-                    "20:55",
-                    "07:10"
-                ],
-                "travel_time": [
-                    "3 hr 4 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Norwegian"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "62",
-                    "46"
-                ],
-                "job": "David",
-                "new": false,
-                "price_change": 0,
-                "total_price": "108"
-            },
-            {
-                "date": [
-                    "2027-03-24",
-                    "2027-03-28"
-                ],
-                "origin": [
-                    "FMM",
-                    "AGP"
-                ],
-                "destination": [
-                    "AGP",
                     "FMM"
                 ],
                 "time": [
-                    "13:10",
+                    "20:55",
                     "05:50"
                 ],
                 "travel_time": [
-                    "2 hr 55 min",
+                    "3 hr 4 min",
                     "2 hr 45 min"
                 ],
                 "airline": [
@@ -3335,13 +3254,13 @@
                     "0"
                 ],
                 "price": [
-                    "90",
-                    "44"
+                    "56",
+                    "58"
                 ],
                 "job": "David",
                 "new": false,
-                "price_change": 1,
-                "total_price": "134"
+                "price_change": 2,
+                "total_price": "114"
             },
             {
                 "date": [
@@ -3373,13 +3292,13 @@
                     "0"
                 ],
                 "price": [
-                    "90",
+                    "85",
                     "46"
                 ],
                 "job": "David",
                 "new": false,
                 "price_change": 1,
-                "total_price": "136"
+                "total_price": "131"
             },
             {
                 "date": [
@@ -3392,32 +3311,70 @@
                 ],
                 "destination": [
                     "AGP",
-                    "FMM"
+                    "MUC"
                 ],
                 "time": [
                     "17:25",
-                    "05:50"
+                    "07:10"
                 ],
                 "travel_time": [
                     "2 hr 55 min",
-                    "2 hr 45 min"
+                    "2 hr 50 min"
                 ],
                 "airline": [
                     "Ryanair",
-                    "Ryanair"
+                    "Norwegian"
                 ],
                 "stops": [
                     "0",
                     "0"
                 ],
                 "price": [
-                    "106",
-                    "44"
+                    "95",
+                    "46"
                 ],
                 "job": "David",
                 "new": true,
                 "price_change": 0,
-                "total_price": "150"
+                "total_price": "141"
+            },
+            {
+                "date": [
+                    "2027-03-24",
+                    "2027-03-28"
+                ],
+                "origin": [
+                    "FMM",
+                    "AGP"
+                ],
+                "destination": [
+                    "AGP",
+                    "FMM"
+                ],
+                "time": [
+                    "13:10",
+                    "05:50"
+                ],
+                "travel_time": [
+                    "2 hr 55 min",
+                    "2 hr 45 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "85",
+                    "58"
+                ],
+                "job": "David",
+                "new": false,
+                "price_change": 2,
+                "total_price": "143"
             },
             {
                 "date": [
@@ -3450,50 +3407,12 @@
                 ],
                 "price": [
                     "45",
-                    "62"
+                    "66"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 2,
-                "total_price": "107"
-            },
-            {
-                "date": [
-                    "2027-03-25",
-                    "2027-03-28"
-                ],
-                "origin": [
-                    "AGP",
-                    "FMM"
-                ],
-                "destination": [
-                    "FMM",
-                    "AGP"
-                ],
-                "time": [
-                    "14:00",
-                    "09:00"
-                ],
-                "travel_time": [
-                    "2 hr 50 min",
-                    "2 hr 50 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Ryanair"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "47",
-                    "62"
-                ],
-                "job": "Pilar",
-                "new": false,
-                "price_change": 1,
-                "total_price": "109"
+                "total_price": "111"
             },
             {
                 "date": [
@@ -3525,13 +3444,51 @@
                     "0"
                 ],
                 "price": [
-                    "59",
-                    "62"
+                    "54",
+                    "66"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 1,
-                "total_price": "121"
+                "total_price": "120"
+            },
+            {
+                "date": [
+                    "2027-03-25",
+                    "2027-03-28"
+                ],
+                "origin": [
+                    "AGP",
+                    "FMM"
+                ],
+                "destination": [
+                    "FMM",
+                    "AGP"
+                ],
+                "time": [
+                    "14:00",
+                    "09:00"
+                ],
+                "travel_time": [
+                    "2 hr 50 min",
+                    "2 hr 50 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Ryanair"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "57",
+                    "66"
+                ],
+                "job": "Pilar",
+                "new": false,
+                "price_change": 2,
+                "total_price": "123"
             },
             {
                 "date": [
@@ -3564,50 +3521,12 @@
                 ],
                 "price": [
                     "45",
-                    "88"
-                ],
-                "job": "Pilar",
-                "new": false,
-                "price_change": 2,
-                "total_price": "133"
-            },
-            {
-                "date": [
-                    "2027-03-25",
-                    "2027-03-28"
-                ],
-                "origin": [
-                    "AGP",
-                    "MUC"
-                ],
-                "destination": [
-                    "FMM",
-                    "AGP"
-                ],
-                "time": [
-                    "14:00",
-                    "10:40"
-                ],
-                "travel_time": [
-                    "2 hr 50 min",
-                    "3 hr 5 min"
-                ],
-                "airline": [
-                    "Ryanair",
-                    "Norwegian"
-                ],
-                "stops": [
-                    "0",
-                    "0"
-                ],
-                "price": [
-                    "47",
                     "88"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 0,
-                "total_price": "135"
+                "total_price": "133"
             },
             {
                 "date": [
@@ -3639,13 +3558,51 @@
                     "0"
                 ],
                 "price": [
-                    "59",
+                    "54",
                     "88"
                 ],
                 "job": "Pilar",
                 "new": false,
                 "price_change": 1,
-                "total_price": "147"
+                "total_price": "142"
+            },
+            {
+                "date": [
+                    "2027-03-25",
+                    "2027-03-28"
+                ],
+                "origin": [
+                    "AGP",
+                    "MUC"
+                ],
+                "destination": [
+                    "FMM",
+                    "AGP"
+                ],
+                "time": [
+                    "14:00",
+                    "10:40"
+                ],
+                "travel_time": [
+                    "2 hr 50 min",
+                    "3 hr 5 min"
+                ],
+                "airline": [
+                    "Ryanair",
+                    "Norwegian"
+                ],
+                "stops": [
+                    "0",
+                    "0"
+                ],
+                "price": [
+                    "57",
+                    "88"
+                ],
+                "job": "Pilar",
+                "new": false,
+                "price_change": 2,
+                "total_price": "145"
             }
         ]
     },
