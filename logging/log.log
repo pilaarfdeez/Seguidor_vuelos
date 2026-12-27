@@ -268,3 +268,33 @@
 2026-12-25 21:55:47 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
 2026-12-25 21:56:08 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-14']: ['TFS'] --> ['GRX', 'AGP']
 2026-12-25 21:56:08 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:15:39 [WARNING] | (scrape, line 564): API search failed for 2027-02-04: ['GRX', 'AGP'] --> ['TFS'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:15:52 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:16:11 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:16:31 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-04']: ['GRX', 'AGP'] --> ['TFS']
+2026-12-27 21:16:31 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:16:31 [WARNING] | (scrape, line 564): API search failed for 2027-02-05: ['GRX', 'AGP'] --> ['TFS'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:16:43 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:17:00 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:17:24 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-05']: ['GRX', 'AGP'] --> ['TFS']
+2026-12-27 21:17:24 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:17:25 [WARNING] | (scrape, line 564): API search failed for 2027-02-07: ['TFS'] --> ['GRX', 'AGP'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:17:37 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:17:54 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:18:21 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-07']: ['TFS'] --> ['GRX', 'AGP']
+2026-12-27 21:18:21 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:18:21 [WARNING] | (scrape, line 564): API search failed for 2027-02-11: ['GRX', 'AGP'] --> ['TFS'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:18:33 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:18:51 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:19:15 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-11']: ['GRX', 'AGP'] --> ['TFS']
+2026-12-27 21:19:15 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:19:15 [WARNING] | (scrape, line 564): API search failed for 2027-02-12: ['GRX', 'AGP'] --> ['TFS'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:19:27 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:19:46 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:20:07 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-12']: ['GRX', 'AGP'] --> ['TFS']
+2026-12-27 21:20:07 [WARNING] | (scrape, line 517): No results found for the given query.
+2026-12-27 21:20:07 [WARNING] | (scrape, line 564): API search failed for 2027-02-14: ['TFS'] --> ['GRX', 'AGP'] (SearchParseError('Shopping response shape changed — no flights array at inner[2]/[3]: list index out of range')) --> using Selenium
+2026-12-27 21:20:19 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 1/3) --> retrying
+2026-12-27 21:20:37 [WARNING] | (scrape, line 824): Google returned the Flights landing page instead of results (attempt 2/3) --> retrying
+2026-12-27 21:21:03 [ERROR] | (scrape, line 679): Google kept returning the landing page (bot detection) for query ['2027-02-14']: ['TFS'] --> ['GRX', 'AGP']
+2026-12-27 21:21:03 [WARNING] | (scrape, line 517): No results found for the given query.
